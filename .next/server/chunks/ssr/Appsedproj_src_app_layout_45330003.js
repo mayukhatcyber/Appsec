@@ -1,3 +1,0 @@
-module.exports=[44311,a=>{"use strict";var b=a.i(7997);function c({children:a}){return(0,b.jsx)("html",{lang:"en",children:(0,b.jsx)("body",{children:a})})}a.s(["default",()=>c,"metadata",0,{title:"Supply Chain Attack Detector | Real-Time Code Scanner",description:"Real-time scanner for suspicious bash scripts and code patterns, plus supply chain attack education and mitigation guidance."}])}];
-
-//# sourceMappingURL=Appsedproj_src_app_layout_45330003.js.map

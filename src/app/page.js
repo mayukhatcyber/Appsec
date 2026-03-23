@@ -320,28 +320,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="panel recommendations-panel">
-        <div className="panel-head">
-          <div>
-            <span className="section-tag">Next step</span>
-            <h2>When you give me code, this project is ready to analyze it</h2>
-          </div>
-        </div>
-        <div className="recommendations">
-          <article>
-            <strong>Paste unknown scripts before running them</strong>
-            <p>Use the scanner as a triage layer for install commands, automation scripts, and code snippets.</p>
-          </article>
-          <article>
-            <strong>Review flagged lines manually</strong>
-            <p>The app shows exact evidence so you can inspect the risky command instead of trusting a black box.</p>
-          </article>
-          <article>
-            <strong>Expand the rule set over time</strong>
-            <p>Add signatures for your coursework, malware samples, or package ecosystems to make it stronger for your resume.</p>
-          </article>
-        </div>
-      </section>
     </div>
   );
 }
